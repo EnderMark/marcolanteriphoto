@@ -58,13 +58,6 @@ window.SITE_CONFIG = {
     },
     {
       category: "portraits",
-      src: "photos/portraits/portrait-05.jpg",
-      title: "Terrace Smile",
-      location: "Switzerland",
-      aspect: "landscape"
-    },
-    {
-      category: "portraits",
       src: "photos/portraits/portrait-06.jpg",
       title: "Cap Portrait",
       location: "Switzerland",
