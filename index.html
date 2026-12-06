@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marco Lanteri — Photography | Zurich</title>
+  <meta name="description" content="Marco Lanteri — Zurich-based photographer specializing in Portraits, Events, and Urban Storytelling. Available across Switzerland." />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Marco Lanteri — Photography" />
+  <meta property="og:description" content="Zurich-based photographer — Portraits, Events & Urban Storytelling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marcolanteri.com" />
+
+  <!-- Fonts: Editorial Serif + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">MARCO LANTERI</a>
+
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-i18n="hero.location">ZURICH · SWITZERLAND</p>
+        <h1 class="hero-title" data-i18n="hero.title">Portraits, Events &amp; Urban Storytelling.</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Natural light, authentic expressions, and clean editorial aesthetics — capturing people and moments across Zurich and Switzerland.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary" data-i18n="hero.ctaWork">View Selected Work</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="portfolio.heading">Selected Work</h2>
+
+          <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="portfolio.all">All</button>
+            <button type="button" class="filter-btn" data-filter="portraits" role="tab" aria-selected="false" data-i18n="portfolio.portraits">Portraits</button>
+            <button type="button" class="filter-btn" data-filter="events" role="tab" aria-selected="false" data-i18n="portfolio.events">Events</button>
+            <button type="button" class="filter-btn" data-filter="urban" role="tab" aria-selected="false" data-i18n="portfolio.urban">Urban &amp; Action</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+          <!-- Populated dynamically by app.js from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Services -->
+    <section class="section section-bordered" id="about">
+      <div class="container about-grid">
+        <div class="about-bio">
+          <p class="eyebrow" data-i18n="about.eyebrow">ABOUT</p>
+          <h2 class="section-title" data-i18n="about.heading">Behind the lens</h2>
+          <p class="body-text" data-i18n="about.p1">
+            I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.
+          </p>
+          <p class="body-text" data-i18n="about.p2">
+            Whether it's an individual portrait session, a private celebration, or a corporate event, my goal is to deliver timeless, true-to-life images you'll want to revisit for years.
+          </p>
+          <p class="languages-note" data-i18n="about.languages">
+            Available in English, Deutsch, and Italiano.
+          </p>
+        </div>
+
+        <div class="services-list">
+          <p class="eyebrow" data-i18n="services.eyebrow">SERVICES</p>
+          <div class="service-item">
+            <h3 data-i18n="services.portraitsTitle">Portraits &amp; Personal Branding</h3>
+            <p data-i18n="services.portraitsDesc">Outdoor lifestyle portraits, LinkedIn &amp; executive headshots, and creative solo sessions in Zurich.</p>
+          </div>
+          <div class="service-item">
+            <h3 data-i18n="services.eventsTitle">Private &amp; Corporate Events</h3>
+            <p data-i18n="services.eventsDesc">Candid documentary coverage for talks, company gatherings, baptisms, graduations, and intimate celebrations.</p>
+          </div>
+          <div class="service-item">
+            <h3 data-i18n="services.urbanTitle">Urban &amp; Action</h3>
+            <p data-i18n="services.urbanDesc">Dynamic editorial, sports, and night-time urban photography with crisp motion freeze and cinematic light.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-bordered" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow" data-i18n="contact.eyebrow">CONTACT</p>
+        <h2 class="section-title" data-i18n="contact.heading">Let's work together</h2>
+        <p class="body-text contact-lead" data-i18n="contact.lead">
+          Planning a portrait session or an upcoming event in Zurich? Reach out with your date and idea — I usually reply within 24 hours.
+        </p>
+
+        <div class="contact-cards">
+          <!-- Email -->
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+            <a href="mailto:hello@marcolanteri.com" class="contact-value" id="contactEmailLink">hello@marcolanteri.com</a>
+            <button type="button" class="copy-btn" id="copyEmailBtn" data-i18n="contact.copyEmail">Copy email</button>
+          </div>
+
+          <!-- Instagram -->
+          <a href="https://instagram.com/marcolanteri.photo" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link" id="contactInstagramLink">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value" id="contactInstagramHandle">@marcolanteri.photo</span>
+            <span class="contact-hint" data-i18n="contact.igHint">DM for quick inquiries →</span>
+          </a>
+
+          <!-- WhatsApp Business (shown automatically if configured in config.js) -->
+          <a href="#" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link" id="contactWhatsappLink" hidden>
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value" id="contactWhatsappLabel">WhatsApp Business</span>
+            <span class="contact-hint" data-i18n="contact.waHint">Message directly →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Marco Lanteri</span>
+      <span data-i18n="footer.location">Zurich, Switzerland</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
