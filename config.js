@@ -188,6 +188,20 @@ window.SITE_CONFIG = {
       location: "Genova, Italy",
       aspect: "landscape"
     },
+    {
+      category: "urban",
+      src: "photos/urban/urban-06.jpg",
+      title: "Glassy Wave",
+      location: "Santa Cruz, California",
+      aspect: "landscape"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-07.jpg",
+      title: "Sunset Carve",
+      location: "Santa Cruz, California",
+      aspect: "landscape"
+    },
 
     // --- COMMERCIAL ---
     {
