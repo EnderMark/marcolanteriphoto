@@ -212,12 +212,54 @@
     if (e.key === "ArrowRight") stepLightbox(1);
   });
 
+  // About BTS Carousel
+  function initAboutCarousel() {
+    const slides = config.aboutCarousel || [];
+    const imgEl = document.getElementById("aboutAvatar");
+    const prevBtn = document.getElementById("aboutPrev");
+    const nextBtn = document.getElementById("aboutNext");
+    const dotsEl = document.getElementById("aboutDots");
+    if (!imgEl || !slides.length) return;
+
+    let idx = 0;
+
+    function renderSlide() {
+      const slide = slides[idx];
+      imgEl.src = resolvePhotoUrl(slide.src);
+      imgEl.alt = slide.alt || "Marco Lanteri";
+      dotsEl.querySelectorAll(".carousel-dot").forEach((d, i) => {
+        d.classList.toggle("active", i === idx);
+      });
+    }
+
+    dotsEl.innerHTML = "";
+    slides.forEach((_, i) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "carousel-dot";
+      dot.setAttribute("aria-label", `Photo ${i + 1}`);
+      dot.addEventListener("click", () => {
+        idx = i;
+        renderSlide();
+      });
+      dotsEl.appendChild(dot);
+    });
+
+    prevBtn.addEventListener("click", () => {
+      idx = (idx - 1 + slides.length) % slides.length;
+      renderSlide();
+    });
+    nextBtn.addEventListener("click", () => {
+      idx = (idx + 1) % slides.length;
+      renderSlide();
+    });
+
+    renderSlide();
+  }
+
   // Boot
   initContact();
-  const aboutAvatar = document.getElementById("aboutAvatar");
-  if (aboutAvatar) {
-    aboutAvatar.src = resolvePhotoUrl("photos/about-marco.jpg");
-  }
+  initAboutCarousel();
   setLanguage(currentLang);
   renderGallery();
 })();

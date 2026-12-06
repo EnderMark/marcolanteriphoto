@@ -98,14 +98,17 @@
         <div class="about-bio">
           <p class="eyebrow" data-i18n="about.eyebrow">ABOUT</p>
           <h2 class="section-title" data-i18n="about.heading">Behind the lens</h2>
-          <div class="about-profile">
-            <img src="photos/about-marco.jpg" alt="Marco Lanteri" class="about-avatar" id="aboutAvatar" loading="lazy" />
-            <div>
-              <p class="body-text" data-i18n="about.p1">
-                I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.
-              </p>
+          <div class="about-carousel" id="aboutCarousel" aria-label="Behind the scenes photos">
+            <div class="about-carousel-frame">
+              <img src="photos/about-marco.jpg" alt="Marco Lanteri" class="about-avatar" id="aboutAvatar" loading="lazy" />
+              <button type="button" class="carousel-btn carousel-prev" id="aboutPrev" aria-label="Previous photo">‹</button>
+              <button type="button" class="carousel-btn carousel-next" id="aboutNext" aria-label="Next photo">›</button>
             </div>
+            <div class="carousel-dots" id="aboutDots" role="tablist" aria-label="Slide selector"></div>
           </div>
+          <p class="body-text" data-i18n="about.p1">
+            I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.
+          </p>
           <p class="body-text" data-i18n="about.p2">
             Whether it's an individual portrait session, a private celebration, or a corporate event, my goal is to deliver timeless, true-to-life images you'll want to revisit for years.
           </p>

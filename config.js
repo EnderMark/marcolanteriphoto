@@ -9,6 +9,15 @@ window.SITE_CONFIG = {
   // - Set to your Cloudflare R2 public URL (e.g. "https://pub-xxxx.r2.dev" or "https://photos.marcolanteri.com")
   photoBaseUrl: "https://pub-e4b09734ee884fbc91971e0c87a63e75.r2.dev",
 
+  // About section carousel (main portrait + behind-the-scenes)
+  aboutCarousel: [
+    { src: "photos/about-marco.jpg", alt: "Marco Lanteri" },
+    { src: "photos/bts/04_camogli-action.jpg", alt: "Behind the scenes — in action" },
+    { src: "photos/bts/01_gimbal-snow.jpg", alt: "Behind the scenes — alpine blue hour" },
+    { src: "photos/bts/02_tripod-ninh-binh.jpg", alt: "Behind the scenes — on location" },
+    { src: "photos/bts/03_sony-50gm.jpg", alt: "Sony full-frame & 50mm f/1.2 GM" }
+  ],
+
   contact: {
     // Leave empty "" to hide the Email card for now
     email: "",
@@ -53,13 +62,6 @@ window.SITE_CONFIG = {
       category: "portraits",
       src: "photos/portraits/portrait-04.jpg",
       title: "Warm Side Light",
-      location: "Switzerland",
-      aspect: "portrait"
-    },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-06.jpg",
-      title: "Cap Portrait",
       location: "Switzerland",
       aspect: "portrait"
     },
