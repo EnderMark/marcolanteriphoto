@@ -84,6 +84,20 @@ window.SITE_CONFIG = {
       location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-10.jpg",
+      title: "Natural Light Portrait",
+      location: "Italy",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-11.jpg",
+      title: "Candid Laugh",
+      location: "Italy",
+      aspect: "landscape"
+    },
 
     // --- EVENTS ---
     {
