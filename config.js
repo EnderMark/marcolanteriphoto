@@ -14,8 +14,7 @@ window.SITE_CONFIG = {
     { src: "photos/about-marco.jpg", alt: "Marco Lanteri" },
     { src: "photos/bts/04_camogli-action.jpg", alt: "Behind the scenes — in action" },
     { src: "photos/bts/01_gimbal-snow.jpg", alt: "Behind the scenes — alpine blue hour" },
-    { src: "photos/bts/02_tripod-ninh-binh.jpg", alt: "Behind the scenes — on location" },
-    { src: "photos/bts/03_sony-50gm.jpg", alt: "Sony full-frame & 50mm f/1.2 GM" }
+    { src: "photos/bts/02_tripod-ninh-binh.jpg", alt: "Behind the scenes — on location" }
   ],
 
   contact: {
