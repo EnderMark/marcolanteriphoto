@@ -400,7 +400,7 @@ button {
 }
 
 .about-carousel {
-  margin: 24px 0 22px;
+  margin: 24px auto 22px;
   max-width: 340px;
 }
 
