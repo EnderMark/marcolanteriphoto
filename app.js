@@ -257,6 +257,28 @@
     renderSlide();
   }
 
+  // Impressum modal
+  const impressumBtn = document.getElementById("impressumBtn");
+  const impressumModal = document.getElementById("impressumModal");
+  const impressumClose = document.getElementById("impressumClose");
+  if (impressumBtn && impressumModal) {
+    const closeImpressum = () => {
+      impressumModal.hidden = true;
+      document.body.style.overflow = "";
+    };
+    impressumBtn.addEventListener("click", () => {
+      impressumModal.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
+    impressumClose.addEventListener("click", closeImpressum);
+    impressumModal.addEventListener("click", (e) => {
+      if (e.target === impressumModal) closeImpressum();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !impressumModal.hidden) closeImpressum();
+    });
+  }
+
   // Boot
   initContact();
   initAboutCarousel();
