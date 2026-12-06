@@ -9,6 +9,7 @@ Sito portfolio minimale dark, trilingue (**EN / DE / IT**), statico e pronto per
    - `photos/events/`
    - `photos/urban/`
 2. Esporta le foto migliori da Lightroom/Capture One (lato lungo **max 2000px**, qualità **80–85%**, ~250–500 KB a foto così il sito carica istantaneamente).
+   - **Privacy / EXIF:** prima di caricare le foto nel repo, **rimuovi sempre i metadati EXIF** (imposta *Metadata → Copyright Only* o *None* in fase di export) per evitare di esporre coordinate GPS, seriale fotocamera o altre info personali.
 3. Apri `config.js` e aggiorna:
    - `contact` (email, Instagram, e opzionalmente `whatsappNumber` se attivi WhatsApp Business)
    - l'array `photos` con i nomi dei file, titolo e location.
