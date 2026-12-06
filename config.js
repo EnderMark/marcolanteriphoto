@@ -12,6 +12,7 @@ window.SITE_CONFIG = {
   // About section carousel (main portrait + behind-the-scenes)
   aboutCarousel: [
     { src: "photos/about-marco.jpg", alt: "Marco Lanteri" },
+    { src: "photos/bts/05_street-neon.jpg", alt: "Behind the scenes — street photography" },
     { src: "photos/bts/04_camogli-action.jpg", alt: "Behind the scenes — in action" },
     { src: "photos/bts/01_gimbal-snow.jpg", alt: "Behind the scenes — alpine blue hour" },
     { src: "photos/bts/02_tripod-ninh-binh.jpg", alt: "Behind the scenes — on location" }
