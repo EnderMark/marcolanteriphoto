@@ -5,13 +5,13 @@
 
 window.SITE_CONFIG = {
   contact: {
-    email: "hello@marcolanteri.com",
-    instagramHandle: "@marcolanteri.photo",
-    instagramUrl: "https://instagram.com/marcolanteri.photo",
-    // Optional: set your WhatsApp Business number in international format without '+' or spaces
-    // Example: "41791234567" — leave empty "" to hide the WhatsApp card.
-    whatsappNumber: "",
-    whatsappDisplay: "+41 79 000 00 00"
+    // Leave empty "" to hide the Email card for now
+    email: "",
+    instagramHandle: "@marcolanteriphoto",
+    instagramUrl: "https://instagram.com/marcolanteriphoto",
+    // WhatsApp number in international format without '+' or spaces
+    whatsappNumber: "41774996668",
+    whatsappDisplay: "+41 77 499 66 68"
   },
 
   /**
@@ -111,7 +111,7 @@ window.SITE_CONFIG = {
       "about.heading": "Behind the lens",
       "about.p1": "I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.",
       "about.p2": "Whether it's an individual portrait session, a private celebration, or a corporate event, my goal is to deliver timeless, true-to-life images you'll want to revisit for years.",
-      "about.languages": "Available in English, Deutsch, and Italiano.",
+      "about.languages": "Available in English, Italiano, and Español.",
       "services.eyebrow": "SERVICES",
       "services.portraitsTitle": "Portraits & Personal Branding",
       "services.portraitsDesc": "Outdoor lifestyle portraits, LinkedIn & executive headshots, and creative solo sessions in Zurich.",
@@ -148,7 +148,7 @@ window.SITE_CONFIG = {
       "about.heading": "Hinter der Kamera",
       "about.p1": "Ich bin Marco, ein italienischer Fotograf mit Basis in Zürich. Mein Stil verbindet technische Präzision mit einer entspannten, unaufdringlichen Präsenz — damit echte Emotionen und Atmosphäre im Mittelpunkt stehen.",
       "about.p2": "Ob individuelles Porträt-Shooting, private Feier oder Corporate Event: Mein Ziel sind zeitlose, natürliche Bilder, die man auch Jahre später gerne anschaut.",
-      "about.languages": "Verfügbar auf Deutsch, English und Italiano.",
+      "about.languages": "Verfügbar auf English, Italiano und Español.",
       "services.eyebrow": "LEISTUNGEN",
       "services.portraitsTitle": "Porträts & Personal Branding",
       "services.portraitsDesc": "Outdoor-Lifestyle-Porträts, LinkedIn- & Business-Porträts sowie kreative Einzelshootings in Zürich.",
@@ -185,7 +185,7 @@ window.SITE_CONFIG = {
       "about.heading": "Dietro l'obiettivo",
       "about.p1": "Sono Marco, fotografo italiano di base a Zurigo. Il mio approccio unisce precisione tecnica e una presenza discreta e rilassata, lasciando spazio a espressioni vere e atmosfera autentica.",
       "about.p2": "Che si tratti di una sessione ritratti, una festa privata o un evento aziendale, il mio obiettivo è consegnare immagini senza tempo e naturali, belle da rivedere anche a distanza di anni.",
-      "about.languages": "Disponibile in Italiano, English e Deutsch.",
+      "about.languages": "Disponibile in Italiano, English e Español.",
       "services.eyebrow": "SERVIZI",
       "services.portraitsTitle": "Ritratti & Personal Branding",
       "services.portraitsDesc": "Ritratti lifestyle in esterno, headshot per LinkedIn e personal branding, e sessioni creative a Zurigo.",

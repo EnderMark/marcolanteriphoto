@@ -23,9 +23,15 @@
   function initContact() {
     const { email, instagramHandle, instagramUrl, whatsappNumber, whatsappDisplay } = config.contact;
 
+    const emailCard = document.getElementById("contactEmailCard");
     const emailLink = document.getElementById("contactEmailLink");
-    emailLink.href = `mailto:${email}`;
-    emailLink.textContent = email;
+    if (email && email.trim() !== "") {
+      emailLink.href = `mailto:${email}`;
+      emailLink.textContent = email;
+      emailCard.hidden = false;
+    } else {
+      emailCard.hidden = true;
+    }
 
     const igLink = document.getElementById("contactInstagramLink");
     const igHandle = document.getElementById("contactInstagramHandle");
