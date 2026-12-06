@@ -4,6 +4,11 @@
  */
 
 window.SITE_CONFIG = {
+  // Base URL for photos:
+  // - Keep "" for local preview (loads from ./photos/...)
+  // - Set to your Cloudflare R2 public URL (e.g. "https://pub-xxxx.r2.dev" or "https://photos.marcolanteri.com")
+  photoBaseUrl: "https://pub-e4b09734ee884fbc91971e0c87a63e75.r2.dev",
+
   contact: {
     // Leave empty "" to hide the Email card for now
     email: "",
@@ -26,22 +31,57 @@ window.SITE_CONFIG = {
     {
       category: "portraits",
       src: "photos/portraits/portrait-01.jpg",
-      title: "Lakeside Portrait",
-      location: "Zurich",
+      title: "Afternoon Light",
+      location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
     {
       category: "portraits",
       src: "photos/portraits/portrait-02.jpg",
-      title: "Late Afternoon Light",
-      location: "Zurich",
+      title: "Golden Hour Portrait",
+      location: "Hanoi, Vietnam",
       aspect: "landscape"
     },
     {
       category: "portraits",
       src: "photos/portraits/portrait-03.jpg",
-      title: "Blue Hour Profile",
-      location: "Zurich",
+      title: "Evening Balustrade",
+      location: "Hanoi, Vietnam",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-04.jpg",
+      title: "Warm Side Light",
+      location: "Switzerland",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-05.jpg",
+      title: "Terrace Smile",
+      location: "Switzerland",
+      aspect: "landscape"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-06.jpg",
+      title: "Cap Portrait",
+      location: "Switzerland",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-07.jpg",
+      title: "Amber Night Gaze",
+      location: "Switzerland",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-08.jpg",
+      title: "Warm Evening Portrait",
+      location: "Italy",
       aspect: "portrait"
     },
 
@@ -49,21 +89,49 @@ window.SITE_CONFIG = {
     {
       category: "events",
       src: "photos/events/event-01.jpg",
-      title: "Ceremony Moment",
+      title: "Terrace Celebration",
       location: "Italy",
       aspect: "portrait"
     },
     {
       category: "events",
       src: "photos/events/event-02.jpg",
-      title: "Keynote & Graduation",
+      title: "Warm Embrace",
+      location: "Italy",
+      aspect: "portrait"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-03.jpg",
+      title: "Graduation Day",
+      location: "Milan",
+      aspect: "landscape"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-05.jpg",
+      title: "Candid Moment",
+      location: "Milan",
+      aspect: "landscape"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-06.jpg",
+      title: "Evening Networking",
       location: "Zurich",
       aspect: "landscape"
     },
     {
       category: "events",
-      src: "photos/events/event-03.jpg",
-      title: "Terrace Celebration",
+      src: "photos/events/event-07.jpg",
+      title: "Candlelight Conversation",
+      location: "Zurich",
+      aspect: "portrait"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-08.jpg",
+      title: "Birthday Toast",
       location: "Italy",
       aspect: "portrait"
     },
@@ -72,23 +140,60 @@ window.SITE_CONFIG = {
     {
       category: "urban",
       src: "photos/urban/urban-01.jpg",
-      title: "Limmat Blue Hour",
+      title: "Concrete & Ollie",
       location: "Zurich",
       aspect: "landscape"
     },
     {
       category: "urban",
       src: "photos/urban/urban-02.jpg",
-      title: "Skate & Concrete",
+      title: "Limmat Blue Hour",
       location: "Zurich",
-      aspect: "portrait"
+      aspect: "landscape"
     },
     {
       category: "urban",
       src: "photos/urban/urban-03.jpg",
       title: "Barceloneta Mid-Air",
       location: "Barcelona",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-04.jpg",
+      title: "Peacock in Flight",
+      location: "Genova, Italy",
       aspect: "landscape"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-05.jpg",
+      title: "Sunset Rooftop",
+      location: "Genova, Italy",
+      aspect: "landscape"
+    },
+
+    // --- COMMERCIAL ---
+    {
+      category: "commercial",
+      src: "photos/commercial/commercial-01.jpg",
+      title: "Crystal Splash",
+      location: "Studio",
+      aspect: "portrait"
+    },
+    {
+      category: "commercial",
+      src: "photos/commercial/commercial-02.jpg",
+      title: "Cocktail Splash",
+      location: "Studio",
+      aspect: "portrait"
+    },
+    {
+      category: "commercial",
+      src: "photos/commercial/commercial-03.jpg",
+      title: "Ice & Wood",
+      location: "Studio",
+      aspect: "portrait"
     }
   ],
 
@@ -107,6 +212,7 @@ window.SITE_CONFIG = {
       "portfolio.portraits": "Portraits",
       "portfolio.events": "Events",
       "portfolio.urban": "Urban & Action",
+      "portfolio.commercial": "Commercial",
       "about.eyebrow": "ABOUT",
       "about.heading": "Behind the lens",
       "about.p1": "I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.",
@@ -144,6 +250,7 @@ window.SITE_CONFIG = {
       "portfolio.portraits": "Porträts",
       "portfolio.events": "Events",
       "portfolio.urban": "Urban & Action",
+      "portfolio.commercial": "Commercial",
       "about.eyebrow": "ÜBER MICH",
       "about.heading": "Hinter der Kamera",
       "about.p1": "Ich bin Marco, ein italienischer Fotograf mit Basis in Zürich. Mein Stil verbindet technische Präzision mit einer entspannten, unaufdringlichen Präsenz — damit echte Emotionen und Atmosphäre im Mittelpunkt stehen.",
@@ -181,6 +288,7 @@ window.SITE_CONFIG = {
       "portfolio.portraits": "Ritratti",
       "portfolio.events": "Eventi",
       "portfolio.urban": "Urban & Action",
+      "portfolio.commercial": "Commercial",
       "about.eyebrow": "CHI SONO",
       "about.heading": "Dietro l'obiettivo",
       "about.p1": "Sono Marco, fotografo italiano di base a Zurigo. Il mio approccio unisce precisione tecnica e una presenza discreta e rilassata, lasciando spazio a espressioni vere e atmosfera autentica.",

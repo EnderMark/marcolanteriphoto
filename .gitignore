@@ -1,0 +1,3 @@
+# Keep portfolio photos out of Git history (hosted on Cloudflare R2)
+photos/
+.DS_Store

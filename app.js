@@ -69,6 +69,11 @@
     });
   }
 
+  function resolvePhotoUrl(src) {
+    const base = (config.photoBaseUrl || "").replace(/\/+$/, "");
+    return base ? `${base}/${src.replace(/^\/+/, "")}` : src;
+  }
+
   // Render gallery
   function renderGallery() {
     visiblePhotos =
@@ -86,7 +91,7 @@
       card.setAttribute("aria-label", `${photo.title} — ${photo.location}`);
 
       const img = document.createElement("img");
-      img.src = photo.src;
+      img.src = resolvePhotoUrl(photo.src);
       img.alt = `${photo.title} — ${photo.location}`;
       img.loading = "lazy";
 
@@ -140,7 +145,7 @@
   function updateLightbox() {
     const photo = visiblePhotos[lightboxIndex];
     if (!photo) return;
-    lightboxImg.src = photo.src;
+    lightboxImg.src = resolvePhotoUrl(photo.src);
     lightboxImg.alt = photo.title;
     lightboxCaption.textContent = `${photo.title} · ${photo.location}`;
   }
