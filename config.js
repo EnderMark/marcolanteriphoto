@@ -77,6 +77,13 @@ window.SITE_CONFIG = {
       location: "Italy",
       aspect: "portrait"
     },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-09.jpg",
+      title: "Calligraphy Master",
+      location: "Hanoi, Vietnam",
+      aspect: "portrait"
+    },
 
     // --- EVENTS ---
     {
@@ -210,6 +217,7 @@ window.SITE_CONFIG = {
       "about.heading": "Behind the lens",
       "about.p1": "I'm Marco, an Italian photographer based in Zurich. My approach blends technical precision with a relaxed, unobtrusive presence — letting real expressions and genuine atmosphere lead every frame.",
       "about.p2": "Whether it's an individual portrait session, a private celebration, or a corporate event, my goal is to deliver timeless, true-to-life images you'll want to revisit for years.",
+      "about.gear": "Shooting on flagship Sony full-frame systems with dual backup bodies and studio lighting — built for low-light events, fast action, and high-resolution editorial work.",
       "about.languages": "Available in English, Italiano, and Español.",
       "services.eyebrow": "SERVICES",
       "services.portraitsTitle": "Portraits & Personal Branding",
@@ -248,6 +256,7 @@ window.SITE_CONFIG = {
       "about.heading": "Hinter der Kamera",
       "about.p1": "Ich bin Marco, ein italienischer Fotograf mit Basis in Zürich. Mein Stil verbindet technische Präzision mit einer entspannten, unaufdringlichen Präsenz — damit echte Emotionen und Atmosphäre im Mittelpunkt stehen.",
       "about.p2": "Ob individuelles Porträt-Shooting, private Feier oder Corporate Event: Mein Ziel sind zeitlose, natürliche Bilder, die man auch Jahre später gerne anschaut.",
+      "about.gear": "Ich fotografiere mit professionellen Sony-Vollformat-Systemen, doppelten Backup-Kameras und mobilem Studioblitz — zuverlässig für Low-Light-Events, schnelle Action und hochauflösende Editorial-Aufnahmen.",
       "about.languages": "Verfügbar auf English, Italiano und Español.",
       "services.eyebrow": "LEISTUNGEN",
       "services.portraitsTitle": "Porträts & Personal Branding",
@@ -286,6 +295,7 @@ window.SITE_CONFIG = {
       "about.heading": "Dietro l'obiettivo",
       "about.p1": "Sono Marco, fotografo italiano di base a Zurigo. Il mio approccio unisce precisione tecnica e una presenza discreta e rilassata, lasciando spazio a espressioni vere e atmosfera autentica.",
       "about.p2": "Che si tratti di una sessione ritratti, una festa privata o un evento aziendale, il mio obiettivo è consegnare immagini senza tempo e naturali, belle da rivedere anche a distanza di anni.",
+      "about.gear": "Lavoro con sistemi Sony full-frame di fascia ammiraglia, doppio corpo macchina di backup e illuminazione da studio portatile — pronti per eventi in poca luce, azione rapida e stampe editoriali ad alta risoluzione.",
       "about.languages": "Disponibile in Italiano, English e Español.",
       "services.eyebrow": "SERVIZI",
       "services.portraitsTitle": "Ritratti & Personal Branding",

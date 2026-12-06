@@ -214,6 +214,10 @@
 
   // Boot
   initContact();
+  const aboutAvatar = document.getElementById("aboutAvatar");
+  if (aboutAvatar) {
+    aboutAvatar.src = resolvePhotoUrl("photos/about-marco.jpg");
+  }
   setLanguage(currentLang);
   renderGallery();
 })();

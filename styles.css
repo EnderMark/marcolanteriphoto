@@ -399,6 +399,26 @@ button {
   align-items: start;
 }
 
+.about-profile {
+  margin-top: 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.about-avatar {
+  width: 96px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.about-profile .body-text {
+  margin-top: 0;
+}
+
 .body-text {
   margin: 18px 0 0;
   font-size: 0.98rem;
