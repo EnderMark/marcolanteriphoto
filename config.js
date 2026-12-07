@@ -86,6 +86,7 @@ window.SITE_CONFIG = {
       location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
+    /* TODO: ask permission before publishing
     {
       category: "portraits",
       src: "photos/portraits/portrait-10.jpg",
@@ -93,6 +94,7 @@ window.SITE_CONFIG = {
       location: "Italy",
       aspect: "portrait"
     },
+    */
 
     // --- EVENTS ---
     {
