@@ -93,13 +93,6 @@ window.SITE_CONFIG = {
       location: "Italy",
       aspect: "portrait"
     },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-11.jpg",
-      title: "Candid Laugh",
-      location: "Italy",
-      aspect: "landscape"
-    },
 
     // --- EVENTS ---
     {
