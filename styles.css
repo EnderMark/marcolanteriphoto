@@ -412,6 +412,7 @@ button {
   border-radius: var(--radius);
   border: 1px solid var(--border-strong);
   background: var(--bg-elevated);
+  touch-action: pan-y;
 }
 
 .about-avatar {

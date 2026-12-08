@@ -254,6 +254,27 @@
       renderSlide();
     });
 
+    // Touch & pointer swipe support
+    const frameEl = imgEl.parentElement;
+    let startX = null;
+    let startY = null;
+    frameEl.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) return;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+    frameEl.addEventListener("touchend", (e) => {
+      if (startX === null || !e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - startX;
+      const dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        idx = dx < 0 ? (idx + 1) % slides.length : (idx - 1 + slides.length) % slides.length;
+        renderSlide();
+      }
+      startX = null;
+      startY = null;
+    }, { passive: true });
+
     renderSlide();
   }
 
