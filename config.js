@@ -38,8 +38,8 @@ window.SITE_CONFIG = {
   photos: [
     {
       category: "portraits",
-      src: "photos/portraits/portrait-09.jpg",
-      title: "Calligraphy Master",
+      src: "photos/portraits/portrait-03.jpg",
+      title: "Evening Balustrade",
       location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
@@ -66,10 +66,10 @@ window.SITE_CONFIG = {
     },
     {
       category: "portraits",
-      src: "photos/portraits/portrait-02.jpg",
-      title: "Golden Hour Portrait",
+      src: "photos/portraits/portrait-09.jpg",
+      title: "Calligraphy Master",
       location: "Hanoi, Vietnam",
-      aspect: "landscape"
+      aspect: "portrait"
     },
     {
       category: "urban",
@@ -185,10 +185,10 @@ window.SITE_CONFIG = {
     },
     {
       category: "portraits",
-      src: "photos/portraits/portrait-03.jpg",
-      title: "Evening Balustrade",
+      src: "photos/portraits/portrait-02.jpg",
+      title: "Golden Hour Portrait",
       location: "Hanoi, Vietnam",
-      aspect: "portrait"
+      aspect: "landscape"
     },
     {
       category: "urban",
