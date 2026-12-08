@@ -74,7 +74,13 @@
     return base ? `${base}/${src.replace(/^\/+/, "")}` : src;
   }
 
-  // Render gallery
+  function getColumnCount() {
+    if (window.innerWidth <= 520) return 1;
+    if (window.innerWidth <= 820) return 2;
+    return 3;
+  }
+
+  // Render gallery (left-to-right masonry columns)
   function renderGallery() {
     visiblePhotos =
       currentFilter === "all"
@@ -82,6 +88,13 @@
         : config.photos.filter((p) => p.category === currentFilter);
 
     galleryGrid.innerHTML = "";
+    const colCount = getColumnCount();
+    const cols = Array.from({ length: colCount }, () => {
+      const col = document.createElement("div");
+      col.className = "gallery-col";
+      galleryGrid.appendChild(col);
+      return col;
+    });
 
     visiblePhotos.forEach((photo, idx) => {
       const card = document.createElement("article");
@@ -125,9 +138,18 @@
         }
       });
 
-      galleryGrid.appendChild(card);
+      cols[idx % colCount].appendChild(card);
     });
   }
+
+  let lastColCount = getColumnCount();
+  window.addEventListener("resize", () => {
+    const next = getColumnCount();
+    if (next !== lastColCount) {
+      lastColCount = next;
+      renderGallery();
+    }
+  });
 
   // Lightbox
   function openLightbox(idx) {

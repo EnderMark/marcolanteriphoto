@@ -303,15 +303,21 @@ button {
   background: var(--bg-elevated);
 }
 
-/* Gallery Masonry Grid */
+/* Gallery Masonry Grid (left-to-right column distribution) */
 .gallery-grid {
-  columns: 3 320px;
-  column-gap: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.gallery-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
 .photo-card {
-  break-inside: avoid;
-  margin-bottom: 18px;
   position: relative;
   overflow: hidden;
   background: var(--bg-elevated);
@@ -760,12 +766,12 @@ button {
   }
 
   .gallery-grid {
-    columns: 2 220px;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 520px) {
   .gallery-grid {
-    columns: 1;
+    grid-template-columns: 1fr;
   }
 }
