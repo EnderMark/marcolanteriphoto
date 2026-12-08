@@ -66,8 +66,8 @@ window.SITE_CONFIG = {
     },
     {
       category: "portraits",
-      src: "photos/portraits/portrait-09.jpg",
-      title: "Calligraphy Master",
+      src: "photos/portraits/portrait-01.jpg",
+      title: "Afternoon Light",
       location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
@@ -115,8 +115,8 @@ window.SITE_CONFIG = {
     },
     {
       category: "portraits",
-      src: "photos/portraits/portrait-01.jpg",
-      title: "Afternoon Light",
+      src: "photos/portraits/portrait-09.jpg",
+      title: "Calligraphy Master",
       location: "Hanoi, Vietnam",
       aspect: "portrait"
     },
