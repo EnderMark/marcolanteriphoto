@@ -36,14 +36,6 @@ window.SITE_CONFIG = {
    * Aspect (used for placeholder preview until image file exists): "portrait" | "landscape" | "square"
    */
   photos: [
-    // --- PORTRAITS ---
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-01.jpg",
-      title: "Afternoon Light",
-      location: "Hanoi, Vietnam",
-      aspect: "portrait"
-    },
     {
       category: "portraits",
       src: "photos/portraits/portrait-02.jpg",
@@ -52,77 +44,10 @@ window.SITE_CONFIG = {
       aspect: "landscape"
     },
     {
-      category: "portraits",
-      src: "photos/portraits/portrait-03.jpg",
-      title: "Evening Balustrade",
-      location: "Hanoi, Vietnam",
-      aspect: "portrait"
-    },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-04.jpg",
-      title: "Warm Side Light",
-      location: "Switzerland",
-      aspect: "portrait"
-    },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-07.jpg",
-      title: "Amber Night Gaze",
-      location: "Switzerland",
-      aspect: "portrait"
-    },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-08.jpg",
-      title: "Warm Evening Portrait",
-      location: "Italy",
-      aspect: "portrait"
-    },
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-09.jpg",
-      title: "Calligraphy Master",
-      location: "Hanoi, Vietnam",
-      aspect: "portrait"
-    },
-    /* TODO: ask permission before publishing
-    {
-      category: "portraits",
-      src: "photos/portraits/portrait-10.jpg",
-      title: "Natural Light Portrait",
-      location: "Italy",
-      aspect: "portrait"
-    },
-    */
-
-    // --- EVENTS ---
-    {
-      category: "events",
-      src: "photos/events/event-01.jpg",
-      title: "Terrace Celebration",
-      location: "Italy",
-      aspect: "portrait"
-    },
-    {
-      category: "events",
-      src: "photos/events/event-02.jpg",
-      title: "Warm Embrace",
-      location: "Italy",
-      aspect: "portrait"
-    },
-    {
-      category: "events",
-      src: "photos/events/event-03.jpg",
-      title: "Graduation Day",
-      location: "Milan",
-      aspect: "landscape"
-    },
-    {
-      category: "events",
-      src: "photos/events/event-05.jpg",
-      title: "Candid Moment",
-      location: "Milan",
+      category: "urban",
+      src: "photos/urban/urban-01.jpg",
+      title: "Concrete & Ollie",
+      location: "Zurich",
       aspect: "landscape"
     },
     {
@@ -133,40 +58,38 @@ window.SITE_CONFIG = {
       aspect: "landscape"
     },
     {
-      category: "events",
-      src: "photos/events/event-07.jpg",
-      title: "Candlelight Conversation",
-      location: "Zurich",
+      category: "commercial",
+      src: "photos/commercial/commercial-01.jpg",
+      title: "Crystal Splash",
+      location: "Studio",
       aspect: "portrait"
     },
     {
+      category: "portraits",
+      src: "photos/portraits/portrait-09.jpg",
+      title: "Calligraphy Master",
+      location: "Hanoi, Vietnam",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-06.jpg",
+      title: "Glassy Wave",
+      location: "Santa Cruz, California",
+      aspect: "landscape"
+    },
+    {
       category: "events",
-      src: "photos/events/event-08.jpg",
-      title: "Birthday Toast",
+      src: "photos/events/event-02.jpg",
+      title: "Warm Embrace",
       location: "Italy",
       aspect: "portrait"
     },
-
-    // --- URBAN & ACTION ---
     {
-      category: "urban",
-      src: "photos/urban/urban-01.jpg",
-      title: "Concrete & Ollie",
-      location: "Zurich",
-      aspect: "landscape"
-    },
-    {
-      category: "urban",
-      src: "photos/urban/urban-02.jpg",
-      title: "Limmat Blue Hour",
-      location: "Zurich",
-      aspect: "landscape"
-    },
-    {
-      category: "urban",
-      src: "photos/urban/urban-03.jpg",
-      title: "Barceloneta Mid-Air",
-      location: "Barcelona",
+      category: "portraits",
+      src: "photos/portraits/portrait-04.jpg",
+      title: "Warm Side Light",
+      location: "Switzerland",
       aspect: "portrait"
     },
     {
@@ -177,34 +100,11 @@ window.SITE_CONFIG = {
       aspect: "landscape"
     },
     {
-      category: "urban",
-      src: "photos/urban/urban-05.jpg",
-      title: "Sunset Rooftop",
-      location: "Genova, Italy",
+      category: "events",
+      src: "photos/events/event-03.jpg",
+      title: "Graduation Day",
+      location: "Milan",
       aspect: "landscape"
-    },
-    {
-      category: "urban",
-      src: "photos/urban/urban-06.jpg",
-      title: "Glassy Wave",
-      location: "Santa Cruz, California",
-      aspect: "landscape"
-    },
-    {
-      category: "urban",
-      src: "photos/urban/urban-07.jpg",
-      title: "Sunset Carve",
-      location: "Santa Cruz, California",
-      aspect: "landscape"
-    },
-
-    // --- COMMERCIAL ---
-    {
-      category: "commercial",
-      src: "photos/commercial/commercial-01.jpg",
-      title: "Crystal Splash",
-      location: "Studio",
-      aspect: "portrait"
     },
     {
       category: "commercial",
@@ -214,12 +114,105 @@ window.SITE_CONFIG = {
       aspect: "portrait"
     },
     {
+      category: "portraits",
+      src: "photos/portraits/portrait-01.jpg",
+      title: "Afternoon Light",
+      location: "Hanoi, Vietnam",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-02.jpg",
+      title: "Limmat Blue Hour",
+      location: "Zurich",
+      aspect: "landscape"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-08.jpg",
+      title: "Birthday Toast",
+      location: "Italy",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-07.jpg",
+      title: "Amber Night Gaze",
+      location: "Switzerland",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-03.jpg",
+      title: "Barceloneta Mid-Air",
+      location: "Barcelona",
+      aspect: "portrait"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-05.jpg",
+      title: "Candid Moment",
+      location: "Milan",
+      aspect: "landscape"
+    },
+    {
       category: "commercial",
       src: "photos/commercial/commercial-03.jpg",
       title: "Ice & Wood",
       location: "Studio",
       aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-08.jpg",
+      title: "Warm Evening Portrait",
+      location: "Italy",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-07.jpg",
+      title: "Sunset Carve",
+      location: "Santa Cruz, California",
+      aspect: "landscape"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-07.jpg",
+      title: "Candlelight Conversation",
+      location: "Zurich",
+      aspect: "portrait"
+    },
+    {
+      category: "portraits",
+      src: "photos/portraits/portrait-03.jpg",
+      title: "Evening Balustrade",
+      location: "Hanoi, Vietnam",
+      aspect: "portrait"
+    },
+    {
+      category: "urban",
+      src: "photos/urban/urban-05.jpg",
+      title: "Sunset Rooftop",
+      location: "Genova, Italy",
+      aspect: "landscape"
+    },
+    {
+      category: "events",
+      src: "photos/events/event-01.jpg",
+      title: "Terrace Celebration",
+      location: "Italy",
+      aspect: "portrait"
     }
+    /* TODO: ask permission before publishing
+    ,{
+      category: "portraits",
+      src: "photos/portraits/portrait-10.jpg",
+      title: "Natural Light Portrait",
+      location: "Italy",
+      aspect: "portrait"
+    }
+    */
   ],
 
   translations: {
