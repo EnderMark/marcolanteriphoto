@@ -14,6 +14,7 @@
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxCounter = document.getElementById("lightboxCounter");
   const lightboxClose = document.getElementById("lightboxClose");
   const lightboxPrev = document.getElementById("lightboxPrev");
   const lightboxNext = document.getElementById("lightboxNext");
@@ -170,6 +171,9 @@
     lightboxImg.src = resolvePhotoUrl(photo.src);
     lightboxImg.alt = photo.title;
     lightboxCaption.textContent = `${photo.title} · ${photo.location}`;
+    if (lightboxCounter) {
+      lightboxCounter.textContent = `${lightboxIndex + 1} / ${visiblePhotos.length}`;
+    }
   }
 
   function stepLightbox(delta) {
@@ -226,6 +230,25 @@
   lightbox.addEventListener("click", (e) => {
     if (e.target === lightbox) closeLightbox();
   });
+
+  // Touch swipe support in Lightbox
+  let lbStartX = null;
+  let lbStartY = null;
+  lightbox.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) return;
+    lbStartX = e.touches[0].clientX;
+    lbStartY = e.touches[0].clientY;
+  }, { passive: true });
+  lightbox.addEventListener("touchend", (e) => {
+    if (lbStartX === null || !e.changedTouches.length) return;
+    const dx = e.changedTouches[0].clientX - lbStartX;
+    const dy = e.changedTouches[0].clientY - lbStartY;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      stepLightbox(dx < 0 ? 1 : -1);
+    }
+    lbStartX = null;
+    lbStartY = null;
+  }, { passive: true });
 
   document.addEventListener("keydown", (e) => {
     if (lightbox.hidden) return;

@@ -6,11 +6,41 @@
   <title>Marco Lanteri | Photography, Zurich</title>
   <meta name="description" content="Marco Lanteri, Zurich-based photographer specializing in Portraits, Events, and Urban Storytelling. Available across Switzerland." />
 
+  <link rel="canonical" href="https://marcolanteri.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
   <!-- Open Graph / Social -->
   <meta property="og:title" content="Marco Lanteri | Photography" />
   <meta property="og:description" content="Zurich-based photographer for Portraits, Events & Urban Storytelling." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://marcolanteri.com" />
+  <meta property="og:url" content="https://marcolanteri.com/" />
+  <meta property="og:image" content="https://pub-e4b09734ee884fbc91971e0c87a63e75.r2.dev/photos/portraits/portrait-02.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marco Lanteri | Photography" />
+  <meta name="twitter:description" content="Zurich-based photographer for Portraits, Events & Urban Storytelling." />
+  <meta name="twitter:image" content="https://pub-e4b09734ee884fbc91971e0c87a63e75.r2.dev/photos/portraits/portrait-02.jpg" />
+
+  <!-- Structured Data (Local SEO — Zurich Photographer) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Marco Lanteri Photography",
+    "url": "https://marcolanteri.com/",
+    "image": "https://pub-e4b09734ee884fbc91971e0c87a63e75.r2.dev/photos/portraits/portrait-02.jpg",
+    "description": "Zurich-based photographer specializing in Portraits, Events, Urban & Action, and Commercial photography.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Zurich",
+      "addressCountry": "CH"
+    },
+    "areaServed": ["Zurich", "Switzerland"],
+    "knowsLanguage": ["English", "Italian", "Spanish"],
+    "sameAs": [
+      "https://instagram.com/marcolanteriphoto"
+    ]
+  }
+  </script>
 
   <!-- Fonts: Editorial Serif + Clean Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -199,6 +229,7 @@
 
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <span class="lightbox-counter" id="lightboxCounter" aria-live="polite"></span>
     <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
     <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
     <figure class="lightbox-figure">
